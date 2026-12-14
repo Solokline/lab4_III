@@ -1,0 +1,5 @@
+experiment,model,roc_auc
+Без утечки,Logistic Regression,0.7618452510323843
+Без утечки,Random Forest,0.7515757444033906
+С утечкой,Logistic Regression,1.0
+С утечкой,Random Forest,1.0
